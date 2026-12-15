@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FocusGuard.Core/FocusGuard.Core.csproj" />
+    <Project Path="src/FocusGuard.Infrastructure/FocusGuard.Infrastructure.csproj" />
+    <Project Path="src/FocusGuard.Worker/FocusGuard.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FocusGuard.Core.Tests/FocusGuard.Core.Tests.csproj" />
+  </Folder>
+</Solution>
